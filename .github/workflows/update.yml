@@ -13,7 +13,7 @@ jobs:
       - name: Check out code
         uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
 
-      - uses: aquaproj/aqua-installer@611554c6f0137ba41c8dd15aca8bee82504ea461 # v4.1.1
+      - uses: aquaproj/aqua-installer@c4b4103e24fc1a5271e45efb5e80190c7871362a # v4.2.0
         with:
           aqua_version: v2.66.1
 
